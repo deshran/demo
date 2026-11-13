@@ -1,0 +1,90 @@
+/* Desh Ran Color System - Easy Theme Editing */
+:root {
+  /* Primary Brand Colors */
+  --primary: 172 52% 39%; /* #2D9C8C - Teal Greenish-Blue */
+  --primary-foreground: 0 0% 100%;
+  --primary-hover: 172 52% 32%;
+  --primary-light: 172 52% 85%;
+  
+  /* Background Colors */
+  --bg-soft: 160 56% 95%; /* #E9F6F3 */
+  --background: 120 14% 98%; /* #F9FAF9 - Off White */
+  --surface: 0 0% 100%;
+  --surface-elevated: 0 0% 100%;
+  
+  /* Text Colors */
+  --text-primary: 174 32% 13%; /* #1B2B2A */
+  --text-muted: 210 9% 46%; /* #6C757D */
+  --text-light: 210 9% 70%;
+  
+  /* Accent Colors */
+  --accent-yellow: 51 100% 52%; /* #FFC107 */
+  --accent-saffron: 30 100% 60%; /* #FF9933 */
+  --accent-yellow-light: 51 100% 85%;
+  --accent-saffron-light: 30 100% 85%;
+  
+  /* Status Colors */
+  --success: 122 39% 49%; /* #4CAF50 */
+  --success-light: 122 39% 85%;
+  --warning: var(--accent-yellow);
+  --error: 0 84% 60%;
+  --error-light: 0 84% 85%;
+  
+  /* Border & Outline */
+  --border: 160 30% 85%;
+  --border-light: 160 30% 90%;
+  --border-strong: 160 30% 70%;
+  
+  /* Shadow Colors */
+  --shadow-color: var(--primary);
+  --shadow-light: hsl(var(--shadow-color) / 0.08);
+  --shadow-medium: hsl(var(--shadow-color) / 0.12);
+  --shadow-strong: hsl(var(--shadow-color) / 0.16);
+  
+  /* Glassmorphic Effects */
+  --glass-bg: hsl(0 0% 100% / 0.8);
+  --glass-bg-dark: hsl(var(--text-primary) / 0.05);
+  --glass-border: hsl(0 0% 100% / 0.2);
+  --glass-shadow: 0 8px 32px hsl(var(--shadow-color) / 0.12);
+  
+  /* Progress & Interactive */
+  --progress-bg: hsl(var(--bg-soft));
+  --progress-fill: hsl(var(--primary));
+  --interactive-hover: hsl(var(--primary) / 0.08);
+  --interactive-active: hsl(var(--primary) / 0.12);
+}
+
+/* Dark theme variants (for future use) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: 174 32% 8%;
+    --surface: 174 32% 12%;
+    --text-primary: 0 0% 95%;
+    --text-muted: 210 9% 70%;
+    --glass-bg: hsl(174 32% 12% / 0.8);
+  }
+}
+
+/* Color utility classes */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+.glass-nav {
+  background: var(--glass-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-top: 1px solid var(--glass-border);
+}
+
+.gradient-primary {
+  background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-hover)));
+}
+
+.gradient-accent {
+  background: linear-gradient(135deg, hsl(var(--accent-saffron)), hsl(var(--accent-yellow)));
+}
