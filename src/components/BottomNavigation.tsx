@@ -54,7 +54,7 @@ export const BottomNavigation = () => {
                 key={item.id}
                 onClick={() => navigate(item.path)}
                 className={cn(
-                  "flex flex-col items-center justify-center py-2 px-3 rounded-lg transition-all duration-200",
+                  "relative flex flex-col items-center justify-center py-2 px-3 rounded-lg transition-all duration-200",
                   "btn-press min-h-[44px] min-w-[44px]", // Touch target size
                   isActive 
                     ? "bg-primary text-primary-foreground shadow-sm" 

@@ -224,6 +224,16 @@ export const mockApi = {
     await delay(300);
     mockStorage.locations.set(userData.user_id, userData);
 
+    const currentUserStr = localStorage.getItem('current_user');
+    if (currentUserStr) {
+      const currentUser = JSON.parse(currentUserStr);
+      localStorage.setItem('current_user', JSON.stringify({
+        ...currentUser,
+        pincode: userData.pincode,
+        selected_location: userData.selected_location,
+      }));
+    }
+
     return {
       message: "Location saved successfully"
     };
@@ -244,6 +254,16 @@ export const mockApi = {
           mockStorage.users.set(email, user);
           localStorage.setItem('current_user', JSON.stringify(user));
         }
+      }
+    } else {
+      const currentUserStr = localStorage.getItem('current_user');
+      if (currentUserStr) {
+        const currentUser = JSON.parse(currentUserStr);
+        localStorage.setItem('current_user', JSON.stringify({
+          ...currentUser,
+          ...profileData,
+          is_profile_completed: true,
+        }));
       }
     }
 

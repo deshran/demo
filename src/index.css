@@ -38,7 +38,7 @@ All colors MUST be HSL.
     --muted: var(--bg-soft);
     --muted-foreground: var(--text-muted);
     
-    --accent: var(--accent-yellow);
+    --accent: var(--bg-soft);
     --accent-foreground: var(--text-primary);
     
     --destructive: 0 84.2% 60.2%;

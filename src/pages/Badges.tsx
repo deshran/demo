@@ -134,7 +134,7 @@ const Badges: React.FC = () => {
                 
                 {/* Status badge */}
                 {badge.progress === 100 ? (
-                  <Badge variant="default" className="text-[10px] px-2 py-0.5 bg-accent-green/10 text-accent-green">
+                  <Badge variant="default" className="text-[10px] px-2 py-0.5 bg-success/10 text-success">
                     Completed
                   </Badge>
                 ) : badge.progress > 70 ? (

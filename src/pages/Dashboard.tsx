@@ -172,7 +172,7 @@ export const Dashboard = () => {
 
           <Card className="card-elevated p-4 text-center">
             <div className="space-y-3">
-              <TrendingUp className="w-6 h-6 text-accent-emerald mx-auto" />
+              <TrendingUp className="w-6 h-6 text-success mx-auto" />
               <div>
                 <p className="text-h2 font-semibold text-text-primary">+{improvementRate}%</p>
                 <p className="text-sm text-text-muted">Improvement Rate</p>

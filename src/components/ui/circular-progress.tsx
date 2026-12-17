@@ -43,13 +43,15 @@ export const CircularProgress = React.forwardRef<
   return (
     <div 
       ref={ref} 
-      className={cn("relative inline-flex items-center justify-center", className)}
+      className={cn("relative inline-flex items-center justify-center shrink-0", className)}
       style={{ width: size, height: size }}
       {...props}
     >
       <svg
         width={size}
         height={size}
+        viewBox={`0 0 ${size} ${size}`}
+        style={{ width: size, height: size }}
         className="transform -rotate-90"
       >
         {/* Background circle */}
@@ -77,7 +79,7 @@ export const CircularProgress = React.forwardRef<
       </svg>
       {showText && (
         <div className="absolute inset-0 flex items-center justify-center">
-          <span className="text-xs font-semibold text-text-primary">
+          <span className={cn("font-semibold text-text-primary", size <= 44 ? "text-[10px]" : "text-xs")}>
             {Math.round(animatedValue)}%
           </span>
         </div>

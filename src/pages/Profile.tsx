@@ -7,6 +7,7 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
+import { CircularProgress } from "@/components/ui/circular-progress";
 import { Edit3, Settings, LogOut, Mail, Phone, MapPin } from "lucide-react";
 import { getCurrentUser, mockApi, logout } from "@/lib/mockApi";
 import { useToast } from "@/hooks/use-toast";
@@ -243,23 +244,15 @@ export const Profile = () => {
         {/* Profile completion prompt */}
         {!user.is_profile_completed && (
           <Card className="bg-gradient-to-r from-primary/10 to-accent-yellow/10 border-primary/20 p-4">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-3">
               <div className="flex items-center space-x-3">
-                <div className="relative w-8 h-8">
-                  <div className="absolute inset-0 rounded-full border-2 border-border"></div>
-                  <div
-                    className="absolute inset-0 rounded-full border-2 border-primary border-t-transparent"
-                    style={{
-                      transform: `rotate(${(profileCompletionPercentage / 100) * 360}deg)`,
-                      transition: "transform 0.3s ease",
-                    }}
-                  ></div>
-                  <div className="absolute inset-0.5 bg-background rounded-full flex items-center justify-center">
-                    <span className="text-[10px] font-medium text-text-primary">
-                      {profileCompletionPercentage}%
-                    </span>
-                  </div>
-                </div>
+                <CircularProgress
+                  value={profileCompletionPercentage}
+                  size={40}
+                  strokeWidth={3}
+                  showText={true}
+                  animate={true}
+                />
                 <div>
                   <p className="text-small font-medium text-text-primary">{t.profile.completeProfile}</p>
                   <p className="text-[10px] text-text-muted">{t.profile.getRecommendations}</p>

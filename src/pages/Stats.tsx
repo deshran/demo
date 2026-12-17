@@ -224,6 +224,7 @@ export const Stats = () => {
                     value={dailyProgress} 
                     size={64}
                     strokeWidth={4}
+                    showText={false}
                     className="text-primary"
                   />
                   <div className="absolute inset-0 flex items-center justify-center">
@@ -242,10 +243,11 @@ export const Stats = () => {
                     value={weeklyGoal} 
                     size={64}
                     strokeWidth={4}
-                    className="text-accent-emerald"
+                    showText={false}
+                    className="text-success"
                   />
                   <div className="absolute inset-0 flex items-center justify-center">
-                    <TrendingUp className="w-6 h-6 text-accent-emerald" />
+                    <TrendingUp className="w-6 h-6 text-success" />
                   </div>
                 </div>
                 <div className="text-2xl font-bold text-text-primary">
@@ -278,7 +280,7 @@ export const Stats = () => {
             {/* Recent Activity */}
             <Card className="card-elevated p-6 space-y-4">
               <h3 className="text-lg font-semibold text-text-primary flex items-center">
-                <TrendingUp className="w-5 h-5 mr-2 text-accent-emerald" />
+                <TrendingUp className="w-5 h-5 mr-2 text-success" />
                 Recent Activity
               </h3>
               

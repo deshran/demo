@@ -200,8 +200,8 @@ export const Home = () => {
               <div className="flex items-center space-x-2">
                 <CircularProgress 
                   value={profileCompletionPercentage} 
-                  size={24}
-                  strokeWidth={2}
+                  size={22}
+                  strokeWidth={2.5}
                   showText={false}
                   animate={true}
                 />
